@@ -1,0 +1,17 @@
+{
+  "name": "b18-retake2-api",
+  "version": "1.0.0",
+  "description": "Halaman Books catalogue API - CU2 PA B18 second retake back-end",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.2.1"
+  }
+}
